@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 0; height: 240px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; height: 240px; }
+  .cell { display: grid; place-items: center; gap: 14px; padding: 16px; border-right: 1px solid var(--border); }
+  .cell:last-child { border-right: 0; }
+  .cell.dark { background: var(--ink-1000); }
+  .cell.paper { background: var(--ink-50); }
+  .cell.ember { background: var(--ember-500); }
+  .cell img { width: 110px; height: 110px; }
+  .label { font: 500 10.5px/1 var(--font-mono); letter-spacing: 0.06em; text-transform: uppercase; }
+  .light .label { color: var(--ink-600); }
+  .dark .label { color: rgba(255,255,255,0.6); }
+  .ember .label { color: rgba(0,0,0,0.65); }
+</style></head>
+<body>
+<div class="grid3">
+  <div class="cell paper light">
+    <img src="../assets/crew-t-mark-black.svg">
+    <div class="label">Ink on paper</div>
+  </div>
+  <div class="cell dark">
+    <img src="../assets/crew-t-mark-white.svg">
+    <div class="label">Reverse</div>
+  </div>
+  <div class="cell ember">
+    <img src="../assets/crew-t-mark-white.svg">
+    <div class="label">One-off accent</div>
+  </div>
+</div>
+</body></html>

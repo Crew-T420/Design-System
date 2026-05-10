@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 24px; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 14px; align-items: end; }
+  .item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .box { width: 64px; height: 64px; background: var(--ink-1000); border: 1px solid var(--ink-1000); }
+  .name { font: 500 11px/1 var(--font-mono); color: var(--fg-1); }
+  .meta { font: 400 10px/1 var(--font-mono); color: var(--fg-3); }
+</style></head>
+<body>
+  <div class="eyebrow" style="margin-bottom:14px">Corner radii</div>
+  <div class="grid">
+    <div class="item"><div class="box" style="border-radius:0"></div><div class="name">none</div><div class="meta">0</div></div>
+    <div class="item"><div class="box" style="border-radius:2px"></div><div class="name">xs</div><div class="meta">2</div></div>
+    <div class="item"><div class="box" style="border-radius:4px"></div><div class="name">sm</div><div class="meta">4</div></div>
+    <div class="item"><div class="box" style="border-radius:6px"></div><div class="name">md</div><div class="meta">6</div></div>
+    <div class="item"><div class="box" style="border-radius:10px"></div><div class="name">lg</div><div class="meta">10</div></div>
+    <div class="item"><div class="box" style="border-radius:16px"></div><div class="name">xl</div><div class="meta">16</div></div>
+    <div class="item"><div class="box" style="border-radius:999px"></div><div class="name">pill</div><div class="meta">∞</div></div>
+  </div>
+</body></html>

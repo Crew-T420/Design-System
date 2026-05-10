@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 24px 28px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .alert { display: flex; gap: 10px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 8px; background: #fff; align-items: flex-start; }
+  .alert .ic { width: 18px; height: 18px; border-radius: 999px; flex-shrink: 0; margin-top: 1px; display: grid; place-items: center; color: #fff; font: 600 11px/1 var(--font-mono); }
+  .alert .ttl { font: 500 13px/1.2 var(--font-sans); margin-bottom: 2px; }
+  .alert .msg { font: 400 12.5px/1.45 var(--font-sans); color: var(--fg-2); }
+  .a-success .ic { background: #1F7A4D; }
+  .a-success { background: rgba(31,122,77,0.05); border-color: rgba(31,122,77,0.2); }
+  .a-warning .ic { background: #B5821A; }
+  .a-warning { background: rgba(181,130,26,0.05); border-color: rgba(181,130,26,0.2); }
+  .a-danger .ic { background: #B5341A; }
+  .a-danger { background: rgba(181,52,26,0.04); border-color: rgba(181,52,26,0.2); }
+  .a-info .ic { background: var(--ink-1000); }
+
+  .toast { display: flex; gap: 10px; padding: 12px 14px; border-radius: 8px; background: var(--ink-1000); color: #fff; align-items: center; box-shadow: 0 8px 24px rgba(10,10,10,0.18); }
+  .toast .ic { width: 16px; height: 16px; border-radius: 999px; background: #1F7A4D; display: grid; place-items: center; font: 600 10px/1 var(--font-mono); }
+  .toast .msg { font: 500 13px/1 var(--font-sans); }
+  .toast .meta { margin-left: auto; font: 400 11px/1 var(--font-mono); color: rgba(255,255,255,0.5); }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="alert a-success"><div class="ic">✓</div><div><div class="ttl">Saved to disk</div><div class="msg">All four files written to <code style="font-family:var(--font-mono);font-size:11.5px">~/crew-t/</code>.</div></div></div>
+    <div class="alert a-warning"><div class="ic">!</div><div><div class="ttl">Unsaved changes</div><div class="msg">Three edits aren't committed. Press <span class="kbd" style="border:1px solid var(--ink-200);padding:1px 4px;border-radius:3px;font:500 10px/1 var(--font-mono)">⌘S</span>.</div></div></div>
+    <div class="alert a-danger"><div class="ic">×</div><div><div class="ttl">Build failed</div><div class="msg">Type error in <code style="font-family:var(--font-mono);font-size:11.5px">router.ts:42</code> — missing return.</div></div></div>
+    <div class="alert a-info"><div class="ic">i</div><div><div class="ttl">Ships Tuesday</div><div class="msg">v0.4.2 is queued behind one open PR.</div></div></div>
+  </div>
+  <div style="height:14px"></div>
+  <div class="toast"><div class="ic">✓</div><div class="msg">Deploy queued · build #284</div><div class="meta">just now</div></div>
+</body></html>

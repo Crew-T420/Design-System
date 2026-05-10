@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 24px 28px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+  .row:last-child { margin-bottom: 0; }
+  .label { font:500 10.5px/1 var(--font-mono); color:var(--fg-3); letter-spacing:0.06em; text-transform:uppercase; min-width:88px; }
+  .badge { font: 500 11px/1 var(--font-mono); padding: 4px 8px; border-radius: 999px; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 6px; height: 6px; border-radius: 999px; }
+  .b-success { background: rgba(31,122,77,0.1); color: #1F7A4D; }
+  .b-warning { background: rgba(181,130,26,0.12); color: #8B6314; }
+  .b-danger  { background: rgba(181,52,26,0.1); color: #B5341A; }
+  .b-info    { background: var(--ink-100); color: var(--ink-800); }
+  .b-ember   { background: var(--ember-100); color: var(--ember-700); }
+  .b-outline { background: transparent; color: var(--fg-1); border: 1px solid var(--ink-200); }
+  .b-mono    { background: var(--ink-1000); color: #fff; }
+  .chip { font: 400 12px/1 var(--font-sans); padding: 5px 10px; border-radius: 6px; background: var(--ink-100); color: var(--fg-1); border: 1px solid var(--ink-200); display:inline-flex; gap:6px; align-items:center; }
+  .chip .x { color: var(--fg-3); cursor: pointer; font-family: var(--font-mono); }
+</style></head>
+<body>
+  <div class="row"><div class="label">Status</div>
+    <span class="badge b-success"><span class="dot" style="background:#1F7A4D"></span>Shipped</span>
+    <span class="badge b-warning"><span class="dot" style="background:#B5821A"></span>In review</span>
+    <span class="badge b-danger"><span class="dot" style="background:#B5341A"></span>Failing</span>
+    <span class="badge b-info">Draft</span>
+    <span class="badge b-ember">Beta</span>
+  </div>
+  <div class="row"><div class="label">Tonal</div>
+    <span class="badge b-mono">v0.4.2</span>
+    <span class="badge b-outline">main</span>
+    <span class="badge b-info">staging</span>
+    <span class="badge b-info">production</span>
+  </div>
+  <div class="row"><div class="label">Chips</div>
+    <span class="chip">design <span class="x">×</span></span>
+    <span class="chip">infra <span class="x">×</span></span>
+    <span class="chip">ml <span class="x">×</span></span>
+    <span class="chip">+ add</span>
+  </div>
+</body></html>

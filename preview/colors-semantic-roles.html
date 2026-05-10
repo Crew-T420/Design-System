@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 0; height: 220px; display: grid; grid-template-columns: 1fr 1fr; }
+  .pane { padding: 24px 28px; }
+  .pane.dark { background: var(--ink-1000); color: #F5F5F5; }
+  .pane h { display: block; font: 500 10.5px/1 var(--font-mono); letter-spacing:0.06em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 16px; }
+  .dark .h { color: rgba(255,255,255,0.5) !important; }
+  .row { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--border); font: 400 13px/1 var(--font-sans); }
+  .dark .row { border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .row:last-child { border: 0; }
+  .name { font-family: var(--font-mono); font-size: 11px; }
+  .swatch { width: 36px; height: 18px; border-radius: 3px; border: 1px solid rgba(0,0,0,0.08); }
+  .dark .swatch { border: 1px solid rgba(255,255,255,0.1); }
+</style></head>
+<body>
+  <div class="pane">
+    <div class="h" style="color:var(--fg-3); font:500 10.5px/1 var(--font-mono); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:16px">Light</div>
+    <div class="row"><span class="name">--bg</span><span class="swatch" style="background:#FAFAFA"></span></div>
+    <div class="row"><span class="name">--bg-elevated</span><span class="swatch" style="background:#FFFFFF"></span></div>
+    <div class="row"><span class="name">--fg-1</span><span class="swatch" style="background:#0A0A0A"></span></div>
+    <div class="row"><span class="name">--fg-2</span><span class="swatch" style="background:#5C5C5C"></span></div>
+    <div class="row"><span class="name">--border</span><span class="swatch" style="background:#E1E1E1"></span></div>
+  </div>
+  <div class="pane dark">
+    <div style="color:rgba(255,255,255,0.5); font:500 10.5px/1 var(--font-mono); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:16px">Dark</div>
+    <div class="row"><span class="name">--bg</span><span class="swatch" style="background:#0A0A0A"></span></div>
+    <div class="row"><span class="name">--bg-elevated</span><span class="swatch" style="background:#161616"></span></div>
+    <div class="row"><span class="name">--fg-1</span><span class="swatch" style="background:#F5F5F5"></span></div>
+    <div class="row"><span class="name">--fg-2</span><span class="swatch" style="background:#A0A0A0"></span></div>
+    <div class="row"><span class="name">--border</span><span class="swatch" style="background:#262626"></span></div>
+  </div>
+</body></html>

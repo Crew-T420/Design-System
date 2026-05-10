@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  body { padding: 28px 32px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  .lbl { font: 500 11px/1 var(--font-sans); color: var(--fg-1); }
+  .input { font: 400 13px/1 var(--font-sans); padding: 10px 12px; border: 1px solid var(--ink-200); border-radius: 6px; background: #fff; color: var(--fg-1); outline: none; }
+  .input::placeholder { color: var(--fg-3); }
+  .input.focus { border-color: var(--ink-1000); box-shadow: 0 0 0 2px rgba(10,10,10,0.08); }
+  .input.error { border-color: var(--danger); }
+  .help { font: 400 11px/1.3 var(--font-sans); color: var(--fg-2); }
+  .help.err { color: var(--danger); }
+  .ck { display: flex; align-items: center; gap: 8px; font: 400 13px/1 var(--font-sans); }
+  .box { width: 16px; height: 16px; border: 1px solid var(--ink-300); border-radius: 3px; display: grid; place-items: center; background: #fff; }
+  .box.checked { background: var(--ink-1000); border-color: var(--ink-1000); color: #fff; font: 700 11px/1 var(--font-mono); }
+  .switch { width: 32px; height: 18px; background: var(--ink-300); border-radius: 999px; position: relative; }
+  .switch.on { background: var(--ink-1000); }
+  .switch::after { content:""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; background: #fff; border-radius: 999px; transition: 180ms; }
+  .switch.on::after { left: 16px; }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="field">
+      <label class="lbl">Project name</label>
+      <input class="input" placeholder="crew-t-www">
+      <div class="help">Lowercase, hyphenated.</div>
+    </div>
+    <div class="field">
+      <label class="lbl">Domain</label>
+      <input class="input focus" value="crew-t.dev">
+      <div class="help">Focused — 1px ink ring, 2px halo.</div>
+    </div>
+    <div class="field">
+      <label class="lbl">Email</label>
+      <input class="input error" value="hello@">
+      <div class="help err">Enter a complete address.</div>
+    </div>
+    <div class="field">
+      <label class="lbl">Settings</label>
+      <div style="display:flex; gap:18px; padding-top:6px">
+        <div class="ck"><div class="box checked">✓</div> Public</div>
+        <div class="ck"><div class="box"></div> Archive</div>
+        <div class="ck"><div class="switch on"></div> Notify</div>
+      </div>
+    </div>
+  </div>
+</body></html>
