@@ -1,0 +1,1 @@
+A 60px row in a glass list: icon, text with an optional second line, a value or Stamp, and an arrow when the row opens something. No arrow means nothing opens. Rows share one `radius-card` outline and are split by hairlines. Make a tappable row a `button` or `a` inside the list. The consumer provides the icon, text, value and destination.

@@ -1,0 +1,1 @@
+The 60px bar at the top of a screen: one 44px icon button at left, a title in NK57 Expanded Bold 18px, and one action at right. Flush left, never centered. Back uses `arrow-left`; the first screen uses `menu` or nothing. Long titles are cut with an ellipsis, so keep them to two words. The consumer provides the title and the action; every icon button needs an `aria-label`.

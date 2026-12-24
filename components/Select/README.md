@@ -1,0 +1,1 @@
+A 48px button that opens a `ct-menu`: 44px options, the current one filled with `inverse` and ticked. Use it from four options up; for two or three use Radio or TabBar. On a phone, a native `<select>` styled with `ct-input` is fine. Arrow keys move, Enter picks, Escape closes: the consumer wires these.

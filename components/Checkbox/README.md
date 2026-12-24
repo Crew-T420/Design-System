@@ -1,0 +1,1 @@
+A 24px square with a 2px edge and 6px corners, in a 44px row. Ticked, it fills with `inverse`. Use it when any number can be true. Selection is never acid: acid is for the one thing to press. It wraps a native `input`, so the keyboard and screen readers work.

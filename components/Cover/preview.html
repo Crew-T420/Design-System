@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- @dsCard height=288 -->
+<meta charset="utf-8">
+<title>Crew-T</title>
+<link rel="stylesheet" href="../../tokens.css">
+<link rel="stylesheet" href="../bundle.css">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--ground); color:var(--ink); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .b-orange { fill:var(--orange); } .b-acid { fill:var(--acid); } .b-cobalt { fill:var(--cobalt); } .b-paper { fill:var(--paper); } .b-hazard { fill:var(--hazard); } .stripe { fill:var(--black); }
+  .words { position:absolute; left:var(--space-6); right:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-display); font-size:80px; line-height:.95; font-weight:700; letter-spacing:-.02em; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0; font-family:var(--font-mono); font-size:14px; line-height:20px; letter-spacing:.02em; color:var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      orange 192×176 (the loudest ground) · acid 192×112 (the lead) · cobalt 160×112 · hazard 160×176 · paper 128×176 bled off the right edge — ≈ 80% of the box, black ground left at bottom right
+  arrangement a flush modular grid: no gutters, blocks butt edge to edge in two bands, as the brand composes its slides
+  pattern     45° hazard stripes at a space-4 pitch (8px bands) cut in black from the hazard block — "loud, bold, poster type", and the ISO 7010 sign the brand borrows from
+  scales      sides are multiples of space-4 and space-8; stripe pitch space-4; corners radius-none
+-->
+<defs>
+<pattern id="hz" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect class="stripe" x="0" y="0" width="8" height="16"/></pattern>
+</defs>
+<rect class="b-orange" x="0" y="0" width="192" height="176"/>
+<rect class="b-acid" x="0" y="176" width="192" height="112"/>
+<rect class="b-cobalt" x="192" y="0" width="160" height="112"/>
+<rect class="b-hazard" x="192" y="112" width="160" height="176"/>
+<rect class="stripe" x="192" y="112" width="160" height="176" fill="url(#hz)" style="fill:url(#hz)"/>
+<rect class="b-paper" x="352" y="0" width="128" height="176"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Crew-T</h1>
+<p class="tag">stays critical*</p>
+</div>
+</div>
+</body>
+</html>

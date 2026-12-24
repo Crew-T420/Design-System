@@ -1,0 +1,1 @@
+A 24px circle in a 44px row, for picking exactly one of two to four. Picked, it fills with `inverse` around a dot. Give the group one `name`, and one option already picked. More than four options: use Select.

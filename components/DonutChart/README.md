@@ -1,0 +1,1 @@
+A ring for parts of one whole: two to four parts, biggest first, starting at the top. The part that matters is `--chart-hi` and its number is in the middle; the rest step down in grey. Always with a `ct-key` that prints every share, because the greys alone are close. More than four parts: use BarChart lying down.

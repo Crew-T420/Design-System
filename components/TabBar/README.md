@@ -1,0 +1,1 @@
+A segmented pill: tabs sit in one hairline glass capsule with 3px inner padding, labels in sans medium. The current tab is a filled pill in `inverse` with `on-inverse` text; mark it with `aria-current="page"`. Provide 2–5 one-word labels or numbers. Focus shows `focus-ring`.

@@ -1,0 +1,1 @@
+A 120×36 line with no axis, in grey, ending in one `--chart-hi` dot. It sits beside the number it explains, inside a MetricCard or a table row. It shows a direction, not values. If someone will ask “how much”, use LineChart.

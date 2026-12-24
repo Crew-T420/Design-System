@@ -1,0 +1,1 @@
+A 4px `black`-edged bar striped at 45° in `hazard` and `black` (8px bands, a `space-4` pitch), taken from ISO 7010 safety signs, carrying one uppercase label on a solid `hazard` plate. Use it only for danger or a stop-and-read notice, one per view, never as decoration. The consumer provides a short capitalised phrase; the plate keeps `black` text at 14.4:1.

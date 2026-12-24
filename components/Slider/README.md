@@ -1,0 +1,1 @@
+A 4px track and a 24px thumb in a 44px row, for a value where rough is fine. Always print the number beside it. If the exact number matters, use TextField. It wraps a native range input; `--v` holds the filled share.

@@ -1,0 +1,1 @@
+Who is on and when: a row for each person, 24 hour columns, blocks placed with `grid-column`. The block that matters now is `--chart-hi`; the rest are outlined. A 2px line marks the current time. The label goes inside the block. Overnight shifts split into two blocks. Below 600px wide, show 12 hours at a time.

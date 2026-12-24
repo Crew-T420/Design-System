@@ -1,0 +1,1 @@
+One short line in an `inverse` pill, 16px above the AppTabBar, gone after five seconds. It reports what already happened and can offer one action, such as Undo. One at a time. If the person must answer, use Dialog. Announce it with `role="status"`.

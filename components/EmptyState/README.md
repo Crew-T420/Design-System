@@ -1,0 +1,1 @@
+What a list shows when there is nothing in it: icon, a short title that says what is missing, one dry line, and the button that fixes it. A dashed edge says something belongs here. The joke is allowed once, and never when something went wrong.

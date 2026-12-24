@@ -1,0 +1,1 @@
+Rows of 52px split by hairlines, with 14px muted headers. Numbers go right in mono, so units line up; words go left. The sorted column has an arrow and `aria-sort`. State is a Stamp, but in a long list stamp only the exceptions and write OK in `ink-muted`. A picked row is tinted 16%. No stripes and no vertical lines. On a phone, scroll it sideways or turn each row into a ListRow.

@@ -1,199 +1,93 @@
 # Crew-T Design System
 
-> A three-person crew. Impossible problems, elegantly solved.
+stays critical*
 
-Crew-T is the brand of a tiny crew (three people) that ships work most teams would call impossible — and makes it look effortless. The brand voice should sound the same way: quietly confident, technical, never loud.
+Colors, type, components, patterns, motion and voice for Crew-T. Plain HTML and CSS, no build step.
 
-This repository is the source of truth for everything visual: type, color, motion, components, and the few rules that hold them together.
-
----
-
-## Sources
-
-This system was bootstrapped from the following materials supplied by the team:
-
-| Source | Path | Notes |
-|---|---|---|
-| Logomark | `uploads/Final.svg` | Single-color geometric "G" mark — circle with an L-cut interior. Provided as a single 1000×1000 path. Re-saved at `assets/crew-t-mark.svg` with `fill="currentColor"` so it can recolor cleanly. |
-| Typography | "Google Sans" + "Google Sans Code" (Google Fonts) | Specified directly by the team. Loaded via `fonts.googleapis.com` — no `.ttf`/`.woff2` files were supplied. |
-
-If/when you have additional product surfaces (a website, a docs site, a product UI, brand boards, etc.) — drop them in and we'll fold them into this system.
-
----
-
-## Index
-
-```
-.
-├── README.md                  ← you are here
-├── SKILL.md                   ← agent skill manifest
-├── colors_and_type.css        ← all CSS tokens (colors, type, spacing, radii, motion)
-├── assets/                    ← logos and brand artifacts
-│   └── crew-t-mark.svg
-├── preview/                   ← Design System tab cards
-├── ui_kits/
-│   └── crew-t-web/            ← reference site / surface in HTML + JSX
-└── uploads/                   ← original supplied files (do not edit)
-```
-
----
-
-## Content Fundamentals
-
-Crew-T writes the way it builds: **plain, precise, never decorative**. Copy is the engineering of language — every word has to earn its place.
-
-**The name — non-negotiable**
-
-- **Always spelled `Crew-T`** with the hyphen and capital `T`. Never `Crew T`, never `crewt`, never `Crew-t`, never `CREW-T` outside of an eyebrow label.
-- The legal/full name is **`Crew-T420`** — but it is essentially never used in product, marketing, or copy. Reserve for legal documents, footers in fine print, and the occasional easter egg. In all visible UI, headlines, body copy, social, and conversation: **`Crew-T`**.
-- When it appears in a sentence, treat it as a singular proper noun: *"Crew-T ships Tuesday"* (not *"Crew-T ship"*).
-
-**Voice attributes**
-
-- **Quiet confidence.** Never boastful. The work speaks. We say *"runs in 40ms"* not *"blazing-fast performance."*
-- **Technical and exact.** Numbers, names, and verbs over adjectives. *"Three engineers. Sixteen weeks. One binary."*
-- **Direct address.** *"You"* for the reader, *"we"* for the crew. No royal *"we"* speaking on behalf of an industry.
-- **Drop articles when it tightens.** *"Built in a weekend"* over *"It was built in a single weekend."*
-- **No marketing slop.** No *"unleash,"* *"empower,"* *"revolutionary,"* *"game-changing,"* *"seamlessly,"* or *"reimagined."*
-
-**Casing**
-
-- **Sentence case** for everything: headlines, page titles, buttons, nav. (e.g. *"Read the manifesto"* not *"Read The Manifesto"*.)
-- **ALL CAPS** is reserved for tiny eyebrow labels and code annotations — set in mono, with `+0.04em` tracking. Never on body text.
-- **Title Case** is essentially never used.
-
-**Punctuation**
-
-- En-dashes for ranges (`2024–present`), em-dashes — like this — for parenthetical thought. No hyphens substituted in.
-- Oxford comma. Always.
-- One space after a period. Never two.
-- Numerals over spelled-out numbers from `2` upward (*"3 people"* not *"three people"*, except in poetic openers).
-
-**Emoji & decoration**
-
-- **No emoji.** Anywhere. Not in copy, not in product, not in tweets.
-- No exclamation points except in error toasts that genuinely need one ("File not saved!").
-- No "playful" punctuation, no parenthetical winks, no ellipses for drama.
-
-**Examples — the Crew-T way**
-
-| ✅ Yes | ❌ No |
-|---|---|
-| Three people. Built in sixteen weeks. | 🚀 Our amazing team built this in record time! |
-| Read the manifesto | Read Our Manifesto Today ✨ |
-| `404` — that's not here. | Oops! Looks like this page got lost 🙃 |
-| Ships Tuesday. | Coming soon (we promise!) |
-| Crew-T is hiring one engineer. | We're hiring rockstar ninjas to join our family! |
-
----
-
-## Visual Foundations
-
-The system is **monotone by default**. One ink, one paper, a tight neutral ramp between, and a single accent (*ember*) used only when something genuinely needs to be louder than its neighbors. Color is functional, never decorative.
-
-**Color**
-
-- **Ink** (`#0A0A0A`) on **paper** (`#FAFAFA`). The off-black is intentional — `#000` reads industrial, `#0A0A0A` reads considered.
-- A 12-step neutral ramp (`ink-50` → `ink-1000`) covers all surfaces, borders, and text. There is no "primary" color in the conventional sense — primary is **ink**.
-- **Ember** (`#ED5A35`) is the one accent. Use it for: a single hero CTA per page, a critical destructive action, or one chart series that matters more than the others. If you find yourself reaching for ember twice in the same view, you have a hierarchy problem.
-- Semantic colors (`success`, `warning`, `danger`) exist but are deliberately desaturated — they should feel related to ink, not added on top.
-- Dark mode is a literal flip: paper becomes ink, ink becomes paper. No mid-tone grey backgrounds.
-
-**Type**
-
-- **Google Sans** for everything legible — display, body, and UI. Optical-size axis enabled (`opsz 17–18`).
-- **Google Sans Code** for code, kbd, eyebrows, timestamps, version strings, telemetry numbers — anywhere a monospaced texture adds signal.
-- Display sizes lean on `font-weight: 500` (medium), never 700+. Crew-T headlines should feel **set**, not **shouted**.
-- Tight tracking on display (`-0.02em`), normal on body, generous on uppercase mono labels (`+0.04em`).
-- No serifs. No script. No display-only fonts. The system is two families.
-
-**Spacing & layout**
-
-- 4px base unit. Spacing is `0, 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80, 96`. Don't invent off-grid values.
-- Generous whitespace. The smallest comfortable padding inside a card is `24px`; pages breathe at `64–96px` between sections.
-- Containers are quiet: `--container: 960px` for prose, `--container-wide: 1200px` for product. Off-center grids are reserved — most layouts are centered with strong horizontal rhythm.
-- Fixed elements are rare. The header is sticky and translucent (a `backdrop-filter: blur(20px)` over `rgba(250,250,250,0.72)`). Footers do not stick.
-
-**Backgrounds**
-
-- **Flat. Always flat.** No gradients, no noise textures, no patterns, no hand-drawn illustrations.
-- Imagery, when used, is **black-and-white photography with grain** — never tinted, never warm-filtered. If color photography is necessary, it is desaturated to ~30%.
-- Full-bleed imagery is rare and reserved for hero moments. Most pages have no imagery at all.
-- The one exception to "no patterns": a 1px hairline grid (`var(--ink-200)` at 8% opacity) is acceptable behind code samples.
-
-**Borders, radii, shadows**
-
-- **Hairlines over shadows.** Default elevation is a 1px border in `--border` (`#E1E1E1`); shadows are reserved for things that genuinely float (popovers, modals).
-- Corner radii are restrained: `4px` on inputs and small chips, `6–10px` on buttons and cards, `16px` on large surfaces (modals, large cards). Pills (`999px`) only on small status chips, never on buttons.
-- Shadows are layered and subtle: `--shadow-2` for raised cards, `--shadow-pop` for menus and modals. No glowy/colored shadows. Ever.
-
-**Motion**
-
-- **Short. Sharp. No bounce.** Default duration is `180ms` with `cubic-bezier(0.22, 1, 0.36, 1)` (ease-out). Emphasis moments use `240–360ms` with the emphasized curve.
-- Fades are the default transition. Slides are reserved for navigational moves (drawers, route changes). No spring physics. No "playful" overshoot.
-- `prefers-reduced-motion: reduce` is honored everywhere — animations collapse to instant transitions or simple opacity fades.
-
-**Hover & press states**
-
-- **Hover on light surfaces**: 4–6% darker (`color-mix(in oklab, var(--bg) 96%, var(--ink-1000))`). On the ink button, hover is `--ink-800`.
-- **Press**: a 1–2% additional darkening, plus `transform: scale(0.98)` on buttons (no scale on links, cards, or rows).
-- **Focus**: a 2px solid ring in `--ink-1000` (or `--ember-500` on inverse surfaces), 2px offset. No glow, no halo.
-- Disabled = `opacity: 0.4`, `cursor: not-allowed`. Never grey out individual properties.
-
-**Transparency & blur**
-
-- Blur is used precisely twice: behind the sticky header, and on modal scrims (`backdrop-filter: blur(8px)` over `rgba(10,10,10,0.4)`). Never decoratively.
-- Content surfaces are always opaque. We do not stack translucent cards.
-
-**Cards**
-
-- Default card: `--bg-elevated` background, `1px solid var(--border)`, `--r-lg` (10px) corners, no shadow. Padding `24px`.
-- Hover state: border deepens to `--border-strong`. No lift, no shadow appearing.
-- Featured card: same as default plus `--shadow-2`.
-
----
-
-## Iconography
-
-Crew-T does not ship a custom icon font. The system uses **[Lucide](https://lucide.dev)** — a stroke-based, 24×24 set with a 1.5px stroke weight that matches the rest of the brand's restraint.
-
-**Rules**
-
-- **One icon set, one weight.** Lucide at `stroke-width="1.5"`. Mixing weights or styles is a hard no.
-- **24px nominal**, scaled down to 16/20px on dense UI; never scaled up past 32px (use a graphic instead).
-- **Inherit color from `currentColor`.** Icons are never colored; they take their color from text. Ember is reserved.
-- **Pair icons with labels** wherever possible. Icon-only controls require a tooltip and an aria-label.
-- **No emoji as icons.** No unicode glyphs (★, →, ✓) substituting for icons in product UI — use the proper Lucide glyph. Em-dash and en-dash in copy are fine.
-- **No filled / duotone icons** in the same view as outlined ones.
-
-**Loading**
-
-In HTML mocks, link Lucide from CDN:
+## Start
 
 ```html
-<script src="https://unpkg.com/lucide@latest"></script>
-<i data-lucide="arrow-right" stroke-width="1.5"></i>
-<script>lucide.createIcons();</script>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components/bundle.css">
+
+<body data-theme="black">
+  <button class="ct-btn ct-btn--primary">Run</button>
+</body>
 ```
 
-If a needed glyph isn't in Lucide, draw it as a 24×24 SVG with `stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"` so it sits next to the rest cleanly.
+Set `data-theme` to `black`, `orange` or `blue`. Every token and component follows it. To see a component, open its `preview.html` in a browser.
 
----
+## What's here
 
-## Caveats — what's substituted or assumed
+| Path | What |
+| --- | --- |
+| `README.md` | The rules: words, visuals, icons, components |
+| `Voice.md` | Tone of voice, and how we use AI |
+| `Motion.md` | Four moves, three curves, one clock |
+| `Platforms.md` | Building for iOS, Android and everything else |
+| `Story.md` | Where the name comes from |
+| `tokens.css`, `tokens.json` | Every color, size and font, for browsers and for tools |
+| `components/` | One folder each, with a README and a preview. Styles are in `bundle.css` |
+| `assets/` | Logo, 43 icons, 12 pattern files, reference sheets |
+| `fonts/` | All four typefaces |
+| `SKILL.md` | The same rules, short, for AI tools |
+| `LICENSES.md` | Fonts and icons |
 
-- **Fonts:** No `.ttf`/`.woff2` files were provided. The system loads "Google Sans" and "Google Sans Code" from Google Fonts — note that **Google Sans is not freely licensed for commercial use outside Google products**. If you need a drop-in alternative, *Product Sans Vista* / *Open Sans* / *Inter* approximate the geometry. Flag back to the team for the licensed font files if shipping externally.
-- **Logo:** A single circular mark was provided — no wordmark, no clearspace rules, no minimum size, no monochrome reverse spec. Defaults assumed below; please confirm.
-  - Minimum mark size: 24px digital, 8mm print.
-  - Clearspace: `0.25 × mark height` on all sides.
-  - Reverse: same path, color-flipped.
-- **Color accent (ember):** `#ED5A35` was chosen by the system to give "minimal monotone" a single warm note. Replace with the brand's actual accent if/when one exists.
-- **Tone & copy examples** above were written by the system based on the "elegant, impossible, three-person crew" prompt. Read them, push back, swap them.
+## The system
 
----
+Crew-T is International Typographic Style pushed into Digital Brutalism, then kept quiet: hard structure, flat color and monospace numerals, with the calm, minimal feel of the Field Management and wellness dashboards it grew from. Three grounds share one set of token names, so any screen is built once and takes `data-theme="black"` (default), `data-theme="orange"` or `data-theme="blue"` on its root.
 
-## How to use this system
+### Content fundamentals
 
-1. **Link the tokens.** `<link rel="stylesheet" href="/colors_and_type.css">` and use the CSS custom properties everywhere. Don't hardcode colors or font sizes.
-2. **Use the UI kit components** in `ui_kits/crew-t-web/` as the canonical recreation of buttons, inputs, headers, etc.
-3. **Read the SKILL.md** before generating new artifacts — it contains the rules an agent needs to design *as Crew-T*, not *like Crew-T*.
+- Write short, flat and a little dangerous. Lowercase is the default voice: "stays critical*". Use Title Case only for product nouns and panel titles ("Design System").
+- Five rules for tone: quiet confidence (never boast), technical and exact (numbers, names and verbs over adjectives), direct address ("you" for the reader, "we" for the crew), drop articles when it tightens the line, and no marketing slop (never "unleash", "empower", "revolutionary", "game-changing", "seamlessly", "reimagined"). Examples are in `Voice.md`.
+- AI is allowed, AI slop is not. A person decides and signs, AI drafts from Crew-T's own parts, everything is checked, and the first output never ships. No generated people or photos. The full rule is in `Voice.md`.
+- Say the thing, then stop. No exclamation marks, no emoji, no hype words. A footnote asterisk is allowed when the line needs a wink.
+- Name states in capitals inside a stamp: OK, CHECK, DANGER, OFFLINE. The word always carries the state; color supports it.
+- The name is written Crew-T, capital C, capital T, hyphen. Never Crew T or CrewT. Always the short name: never Crew-T420.
+- Thai copy is set in `thai` and follows the same flat tone.
+
+### Visual foundations
+
+- **Grounds.** `ground` is black (default), safety orange or cobalt, the colors of the fig. On Black the text is a soft grey (`ink`, not white) with `ink-muted` darker still; on Orange and Blue it is black and paper. Inside any ground, a data well is `well` (heat grids, meters).
+- **Minimal.** Few colors, lots of room: one ground, one `accent` per view (always `acid`), glass panels with a hairline, big numerals and small quiet labels. No drop shadows, no blur in anything Crew-T draws (a platform's own bars keep theirs, see `Platforms.md`). Signal fills `hazard` and `alarm` carry `black` text and appear only for CHECK and DANGER. `accent` leads: the primary button, the OK stamp, the meter value, once per view.
+- **One job a screen.** Start with one big thing: a number, a name or a chart, set straight on the ground without a box around it. Then at most three small things beside or below it. Say each fact once: an alert that has a badge doesn't also need a card and a list. If a screen needs more, it is two screens.
+- **Tools people use all day.** An admin page or dashboard may hold more, as long as it stays quiet and is built from the real components, unchanged. Three columns with 8px between them: `SideRail` open at left, the page in the middle, and a few facts at right as `MetricCard` and `ListRow`. The page has a title, one acid button, a `SearchField` with a `TabBar` as its filter, and one `Table` in a `Panel`. Sort what needs attention to the top and stamp only the exceptions. Learn structure from other products, never their look.
+- **Soft shapes, from the dashboard references.** Panels use `radius-card`, wells and inner tiles `radius-chip`, buttons, tabs and stamps `radius-pill`. Square corners remain only on the hazard bar, the ruler and full-bleed blocks. A panel hugs its content: the same 24px on every side. Never stretch a panel to fill a grid and leave a chin under the last line; give the spare room to the exhibit or the gaps instead. If a row forces a panel taller than its content, center the content so the gap above and below is the same (`.ct-panel` does this).
+- **Lining.** Every control and panel has a `border-1` hairline at about 22% ink over the ground, on a faint 7% ink glass fill; no heavy 2px ink edges. `border-2` is for emphasis only. Pages have no frame: an empty margin (50px on a 1430×1000 page) does that job, with no lines along the edges.
+- **One grid.** A 1430×1000 page has 50px margins, 12 columns of 103.5px and 8 rows of 99.25px, with 8px gutters, starting 100px from the top. Titles and notes live in columns 1–3 (title 38px, at the top; note ending on the bottom margin). The exhibit fills columns 5–12 from the first row to the last. If an exhibit needs all 12 columns, the title takes the first row alone. A title wraps inside its own columns and never runs over a neighbour. On other sizes, keep 12 columns and 8px gutters and scale the rest.
+- **Read on black, cut the color.** Full orange is for covers, chapter openers and posters: a few big words. On pages people read, the title and text sit on black, and color is one flat block behind the exhibit, full bleed to the right edge, cut in column 4 (50px before the exhibit). One color per page, orange or cobalt. If the exhibit is itself small text or a table, leave the whole page black. With a full-width exhibit, cut the block horizontally under the title row instead.
+- **The ruler is a gimmick.** Two `border-1` ink lines crossing near the top-right corner of a page, marked 1.4 and 1 in `caption`, joke about the page's proportions. Use it once in a while, on a cover or a single opener, and never as the standard page frame, on a run of pages, or in an interface. When in doubt, leave it out.
+- **Spacing.** Blocks sit close together, as in the dashboard references, and the room is inside them. On the `space-*` scale (4, 8, 12, 16, 24, 32, 48, 64): `space-2` (8) between neighbouring blocks, side by side and stacked; `space-6` (24) padding inside a panel or card; `space-4` (16) between a block's title, content and footer, and between a small eyebrow line and the title under it; `space-3` (12) between pills and buttons; `space-6` (24) of clear space under a page header before the first row of blocks; `space-6` around a page. Wells and inner tiles take `space-4` padding. Flush left, ragged right. Blocks never touch each other.
+- **On someone else's platform.** Respect it and blend in. The platform owns the furniture (bars, sheets, menus, pickers, motion) in its own material: Liquid Glass on iOS, Material 3 on Android. Crew-T owns the voice: color, type, numbers, charts, stamps and words. The full rule is in `Platforms.md`: read it before building for iOS, Android or any other system.
+- **Hazard stripes.** The `HazardBar` is a 45° stripe of `hazard` and `black` at a `space-4` pitch, taken from ISO 7010 safety signs. Use it for danger, never as decoration.
+- **Imagery.** Photography is halftone or dithered, black and white, cut square and set on a ground color. Safety-sign imagery (biohazard, danger plates, the biohazard construction diagram) comes from the ISO 7010 vector drawings on Wikimedia Commons. Cite sources for signs (ISO 7010 vector drawings on Wikimedia Commons).
+- **Patterns.** Four, from loud to quiet: `dial`, `static`, `halftone` and `meter`, each in the three grounds (see the Patterns assets). One pattern in a piece, on one ground, with at most one highlight, beside the message and never behind text people have to read. Never in an app screen, never tilted, never from hazard stripes. Icons, halftone photos and patterns together are the graphic elements.
+- **Slides and stories.** Slides are 1920×1080 and stories 1080×1920 on one flat ground (flat orange, blue or black), 60px margins, one vertical rule, the mark small in the top-right corner. See the Slides section for the grid and the Story section for copy. A slide or story may carry one pattern: along the top, down one half, or as a band at the bottom, never touching the words. A slide with reading text has none. In a story, a pattern can fill the top 264px that the app covers; words can't.
+- **Type.** Four voices. `display-xl`, `display-lg`, `headline` and `title` are NK57 Monospace Expanded (Bold, Light for the headline), for the name, big numbers and every title. `label` and `caption` are NK57 Monospace; `note` is NK57 Semi-Condensed. `body-*` is IBM Plex Sans, `thai` is Anuphan. `code` and `code-sm` are IBM Plex Mono (`font-code`), for anything a person would copy or type: code blocks, commands, file names, hex values and token names. NK57 is still the monospace that speaks for the brand (the name, titles, numbers, labels), so never set a headline, a metric or a label in IBM Plex Mono, and never set code in NK57. Code stays in one ink, with comments in `ink-muted`; it sits in a `well` or a panel, with no syntax colors. Labels, buttons, tabs and stamps are set in sentence case in IBM Plex Sans; uppercase is kept for the HazardBar and signage. The whole NK57 family is available in five widths (Condensed, Semi-Condensed, Normal, Semi-Expanded, Expanded), six weights and italics; use width for voice (Expanded for the name, Semi-Condensed for fine print), not for decoration.
+- **Focus.** Every control shows `focus-ring`: a solid black 2px ring then a solid paper 2px ring.
+- **Motion.** Loud things move, tools don't. There are four moves, one from each pattern: `turn` (dial), `fill` (meter), `flip` (static) and `cut` (the grid). They run on one clock, twelve ticks a second, so everything clicks and nothing glides. Ease out coming in (`--ct-ease-out`), ease in leaving (`--ct-ease-in`), ease in-out moving across (`--ct-ease-in-out`). One move at a time, then a hold that is longer than the move. No fades, blur, zoom or bounce, and the mark itself never moves. In an app only `fill` is allowed, for loading and values; every other state change is instant. With reduced motion on, show the finished frame. The full rule is in `Motion.md`, and the classes are in the `Motion` component.
+
+### Iconography
+
+The mark is a stopwatch-like disc with a vertical stroke and a quarter cut, built in nine steps from a circle (see `logo-construction.svg`). On brand tiles it is white on orange, 500px in a 1000px square. It is a single-ink SVG: use `mark-black.svg` on paper, acid, hazard, orange and alarm, and `mark-paper.svg` on black and cobalt; inline it with `currentColor` where you can. Interface icons are Lucide (lucide.dev, ISC): 24px line icons with a 1.5px round stroke on `currentColor`, 20px beside a label, never filled and never colored on their own; see the Icons group and the `Icon` component. Warning imagery is ISO 7010 safety signs, used whole, never redrawn. No emoji and no other icon sets.
+
+### Components
+
+All 31 components live in `components/` as static markup styled by `components/bundle.css`; each preview shows the Black, Orange and Blue grounds side by side, and each README gives the sizes, the states and what you provide.
+
+- **Surfaces, status and data:** `Panel`, `MetricCard`, `Meter`, `HeatGrid`, `Table`, `Stamp`, `HazardBar`.
+- **Getting around:** `AppTabBar` on a phone, `SideRail` from 900px wide, `TopBar`, `ListRow`, and `TabBar` for views inside one page.
+- **Typing and choosing:** `TextField`, `SearchField`, `Select`, `DatePicker`, `Checkbox`, `Radio`, `Switch`, `Slider`, `Button`.
+- **Charts:** `BarChart`, `LineChart`, `DonutChart`, `Sparkline`, `Timeline`.
+- **Talking back:** `Dialog`, `Toast`, `EmptyState`, `Skeleton`.
+
+`Motion` sits beside them: four classes that move the parts above.
+
+Three rules hold them together:
+
+- **Picked is ink, pressed is acid.** A current tab, a ticked box or a chosen day is filled with `inverse`. Acid is only for the one thing to press or the one thing to see.
+- **Edges you can find.** Glass panels keep the 22% hairline. Anything you type in or tick uses `--edge`, which is 3:1 or better on every ground. Everything you tap is at least 44px tall, and everything shows `focus-ring`.
+- **A chart makes one point.** Charts are grey (`--chart`) with one highlight (`--chart-hi`): acid on Black and Blue, black on Orange, where acid is too faint. Red and yellow stay reserved for DANGER and CHECK. Bars start at zero. At most two lines, four donut parts and seven upright bars. If the view already has an acid button, set `--chart-hi: var(--ink)` on the chart.
+
+`--edge`, `--chart`, `--chart-2` and `--chart-hi` are set per ground in `bundle.css`. Build new pieces from the same parts: a glass `border-1` card, a `label` caption, a `display-lg` number.

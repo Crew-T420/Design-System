@@ -1,0 +1,1 @@
+One line that matters, 3px in `--chart-hi` with a dot on the last value, over one 2px grey line to compare with. Two lines at most. Three grid lines, axis text in `caption`. Name the lines in words next to them, not in a legend box. Limits are a dotted line with its number. SVG with the `ct-chart` classes: `grid`, `base`, `hi`, `area`, `dot`.

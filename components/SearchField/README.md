@@ -1,0 +1,1 @@
+A 48px pill with the search icon and a clear button once there is text. The placeholder says what can be found. Results open under it in a `ct-menu` or a ListRow list. When there are none, say so in one line: “Nothing called tank 9.”

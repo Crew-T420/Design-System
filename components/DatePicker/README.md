@@ -1,0 +1,1 @@
+A month grid of 44px days and a time stepper. The week starts on Monday. The picked day is `inverse`, a range is tinted between its two ends, today has an outline, and days outside the month are disabled. Time is 24-hour, in display type, stepped with plus and minus. The consumer provides the month, the picked days and what the arrows do.

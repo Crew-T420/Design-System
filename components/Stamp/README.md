@@ -1,0 +1,1 @@
+A 28px pill state label: a hairline glass pill with a dot and one short word. OK is `accent` with `on-accent` text, CHECK is `hazard`, DANGER is `alarm`, CHECK and DANGER with `black` text and no edge; the plain stamp (OFFLINE) is the glass pill with `ink` text. The word is the state, the color only supports it, so never use a Stamp without its word. Provide one short word.

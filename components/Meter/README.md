@@ -1,0 +1,1 @@
+A row of 20 segments with 3px corners in a `well`: `accent` for the filled share and `line-soft` grey for the rest, with the percentage printed beside the label in `display-lg` scale. The consumer provides the value 0–100; the number is always printed, so the bar is never the only carrier. Use one per panel for a level or progress. Segments are square, 20px tall, 2px apart.

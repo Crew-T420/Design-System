@@ -1,0 +1,1 @@
+A 52×32 pill that turns one thing on or off at once, with its label at left. On, it fills with `inverse` and the dot moves right, so position tells you as well as color. If it needs a Save button, use Checkbox.

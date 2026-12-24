@@ -1,0 +1,1 @@
+Grey blocks in the shape of what is coming, stepping between two tints. Show it after 300ms and swap it for the real thing in place, so nothing jumps. It stops moving when the person prefers reduced motion. If it takes over ten seconds, say what is taking so long.
