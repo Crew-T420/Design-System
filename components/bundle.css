@@ -175,20 +175,20 @@ body { margin: 0; font-family: var(--font-sans); font-size: 18px; line-height: 2
   --ct-ease-out: cubic-bezier(0, 0.7, 0.4, 1);
   --ct-ease-in: cubic-bezier(0.6, 0, 1, 0.3);
   --ct-ease-in-out: cubic-bezier(0.7, 0, 0.3, 1);
-  --ct-out-4: linear(0 0%, 0.738 0% 25%, 0.908 25% 50%, 1.000 50% 75%, 1.000 75% 100%);
-  --ct-in-4: linear(0 0%, 0.020 0% 25%, 0.092 25% 50%, 0.262 50% 75%, 1.000 75% 100%);
-  --ct-in-out-4: linear(0 0%, 0.062 0% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%);
-  --ct-out-12: linear(0 0%, 0.481 0% 8.333%, 0.637 8.333% 16.67%, 0.738 16.67% 25%, 0.811 25% 33.33%, 0.866 33.33% 41.67%, 0.908 41.67% 50%, 0.940 50% 58.33%, 0.963 58.33% 66.67%, 1.000 66.67% 75%, 1.000 75% 83.33%, 1.000 83.33% 91.67%, 1.000 91.67% 100%);
+  --ct-out-4: linear(0 0% 0.1%, 0.738 0.1% 25%, 0.908 25% 50%, 1.000 50% 75%, 1.000 75% 100%);
+  --ct-in-4: linear(0 0% 0.1%, 0.020 0.1% 25%, 0.092 25% 50%, 0.262 50% 75%, 1.000 75% 100%);
+  --ct-in-out-4: linear(0 0% 0.1%, 0.062 0.1% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%);
+  --ct-out-12: linear(0 0% 0.1%, 0.481 0.1% 8.333%, 0.637 8.333% 16.67%, 0.738 16.67% 25%, 0.811 25% 33.33%, 0.866 33.33% 41.67%, 0.908 41.67% 50%, 0.940 50% 58.33%, 0.963 58.33% 66.67%, 1.000 66.67% 75%, 1.000 75% 83.33%, 1.000 83.33% 91.67%, 1.000 91.67% 100%);
 }
 .ct-turn { animation: ct-turn var(--ct-t-4) var(--ct-in-out-4) calc(var(--i, 0) * var(--ct-tick)) both; transform-origin: 50% 50%; transform-box: fill-box; }
 @keyframes ct-turn { from { transform: rotate(-90deg); } to { transform: rotate(0deg); } }
 .ct-turn.is-loop { animation: ct-turn-loop 4s linear calc(var(--i, 0) * var(--ct-tick)) infinite; }
-@keyframes ct-turn-loop { 0% { transform: rotate(0deg); animation-timing-function: linear(0 0%, 0.062 0% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 8.333%, 25% { transform: rotate(90deg); animation-timing-function: linear(0 0%, 0.062 0% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 33.333%, 50% { transform: rotate(180deg); animation-timing-function: linear(0 0%, 0.062 0% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 58.333%, 75% { transform: rotate(270deg); animation-timing-function: linear(0 0%, 0.062 0% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 83.333%, 100% { transform: rotate(360deg); } }
+@keyframes ct-turn-loop { 0% { transform: rotate(0deg); animation-timing-function: linear(0 0% 0.1%, 0.062 0.1% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 8.333%, 25% { transform: rotate(90deg); animation-timing-function: linear(0 0% 0.1%, 0.062 0.1% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 33.333%, 50% { transform: rotate(180deg); animation-timing-function: linear(0 0% 0.1%, 0.062 0.1% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 58.333%, 75% { transform: rotate(270deg); animation-timing-function: linear(0 0% 0.1%, 0.062 0.1% 25%, 0.500 25% 50%, 0.938 50% 75%, 1.000 75% 100%); } 83.333%, 100% { transform: rotate(360deg); } }
 .ct-cut { animation: ct-cut var(--ct-t-4) var(--ct-out-4) calc(var(--i, 0) * var(--ct-tick)) both; --from: inset(0 100% 0 0); }
 .ct-cut--right { --from: inset(0 0 0 100%); } .ct-cut--top { --from: inset(0 0 100% 0); } .ct-cut--bottom { --from: inset(100% 0 0 0); }
 @keyframes ct-cut { from { clip-path: var(--from); } to { clip-path: inset(0 0 0 0); } }
 .ct-cut.is-loop { animation: ct-cut-loop 4s linear calc(var(--i, 0) * var(--ct-tick)) infinite backwards; }
-@keyframes ct-cut-loop { 0% { clip-path: var(--from); animation-timing-function: linear(0 0%, 0.738 0% 25%, 0.908 25% 50%, 1.000 50% 75%, 1.000 75% 100%); } 8.333%, 75% { clip-path: inset(0 0 0 0); animation-timing-function: linear(0 0%, 0.020 0% 25%, 0.092 25% 50%, 0.262 50% 75%, 1.000 75% 100%); } 83.333%, 100% { clip-path: var(--from); } }
+@keyframes ct-cut-loop { 0% { clip-path: var(--from); animation-timing-function: linear(0 0% 0.1%, 0.738 0.1% 25%, 0.908 25% 50%, 1.000 50% 75%, 1.000 75% 100%); } 8.333%, 75% { clip-path: inset(0 0 0 0); animation-timing-function: linear(0 0% 0.1%, 0.020 0.1% 25%, 0.092 25% 50%, 0.262 50% 75%, 1.000 75% 100%); } 83.333%, 100% { clip-path: var(--from); } }
 .ct-flip { display: inline-flex; }
 .ct-flip > i { position: relative; font-style: normal; animation: ct-flip-in calc(3 * var(--ct-tick)) step-end calc(var(--i, 0) * var(--ct-tick)) both; }
 .ct-flip > i::after { content: ""; position: absolute; inset: 0; text-align: center; color: var(--flip-ink, var(--ink)); animation: ct-flip calc(3 * var(--ct-tick)) step-end calc(var(--i, 0) * var(--ct-tick)) backwards; }
